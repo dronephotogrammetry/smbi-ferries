@@ -7,7 +7,7 @@ async function buildSchedule() {
     await new Promise(resolve => {
         fs.createReadStream('./gtfs_data/routes.txt').pipe(csv())
             .on('data', row => {
-                if (row.route_type === '4' || row.route_id.includes('SMBI')) {
+                if (row.route_id.startsWith('SMBI')) {
                     ferryRouteIds.add(row.route_id);
                 }
             })
@@ -16,6 +16,8 @@ async function buildSchedule() {
 
     console.log("2. Mapping TransLink Calendar...");
     const serviceDays = {};
+    const serviceDates = {};
+    const isoDate = d => `${d.slice(0, 4)}-${d.slice(4, 6)}-${d.slice(6, 8)}`;
     await new Promise(resolve => {
         fs.createReadStream('./gtfs_data/calendar.txt').pipe(csv())
             .on('data', row => {
@@ -23,6 +25,22 @@ async function buildSchedule() {
                     1: row.monday === '1', 2: row.tuesday === '1', 3: row.wednesday === '1',
                     4: row.thursday === '1', 5: row.friday === '1', 6: row.saturday === '1', 0: row.sunday === '1' 
                 };
+                serviceDates[row.service_id] = { start: isoDate(row.start_date), end: isoDate(row.end_date), added: [], removed: [] };
+            })
+            .on('end', resolve);
+    });
+
+    // Public holidays and other one-off changes (1 = service added, 2 = removed)
+    await new Promise(resolve => {
+        fs.createReadStream('./gtfs_data/calendar_dates.txt').pipe(csv())
+            .on('data', row => {
+                // A service can exist only as one-off dates, with no calendar.txt row
+                if (!serviceDates[row.service_id]) {
+                    serviceDays[row.service_id] = { 0: false, 1: false, 2: false, 3: false, 4: false, 5: false, 6: false };
+                    serviceDates[row.service_id] = { start: null, end: null, added: [], removed: [] };
+                }
+                const list = row.exception_type === '1' ? 'added' : 'removed';
+                serviceDates[row.service_id][list].push(isoDate(row.date));
             })
             .on('end', resolve);
     });
@@ -77,14 +95,15 @@ async function buildSchedule() {
                         tripFinalStops[row.trip_id] = { seq: seq, stop_id: row.stop_id };
                     }
 
-                    // Save the schedule info
-                    if (targetStops[row.stop_id]) {
+                    // Save the schedule info, skipping stops where nobody can board (pickup_type 1)
+                    if (targetStops[row.stop_id] && row.pickup_type !== '1') {
                         schedule.push({
                             trip_id: row.trip_id, 
-                            time: row.arrival_time, 
+                            time: row.departure_time, 
                             destination: tripData[row.trip_id].destination,
                             stop: targetStops[row.stop_id], 
-                            days: serviceDays[tripData[row.trip_id].service_id]
+                            days: serviceDays[tripData[row.trip_id].service_id],
+                            dates: serviceDates[tripData[row.trip_id].service_id]
                         });
                     }
                 }
@@ -123,6 +142,7 @@ async function buildSchedule() {
         destination: entry.destination,
         stop: entry.stop,
         days: entry.days,
+        dates: entry.dates,
         is_terminating: tripData[entry.trip_id].is_terminating
     }));
 
