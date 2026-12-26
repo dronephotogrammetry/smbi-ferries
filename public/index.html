@@ -8,7 +8,15 @@
     
     <style>
         body { margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f4f4f9; }
-        #map { width: 100vw; height: 60vh; }
+        #map { width: 100vw; height: 60vh; background: #cfe3ec; }
+        .place-label {
+            background: none; border: none; box-shadow: none; padding: 0;
+            color: #5b6470; font-size: 11px; white-space: nowrap;
+            text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff;
+        }
+        .place-label::before { display: none; }
+        .place-label.ferry-stop { color: #1f2d3a; font-size: 13px; font-weight: bold; }
+        .hide-minor-labels .place-label:not(.ferry-stop) { display: none; }
         #schedule-container { height: 40vh; padding: 15px; overflow-y: auto; box-sizing: border-box; }
         h2 { margin-top: 0; color: #333; }
         table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border-radius: 5px; overflow: hidden; }
@@ -85,13 +93,69 @@
         const map = L.map('map', {
             maxBounds: bayBounds,
             maxBoundsViscosity: 1.0, 
-            minZoom: 11, 
+            zoomSnap: 0.25,
             maxZoom: 15  
-        }).setView([-27.615, 153.345], 13);
+        }).fitBounds([[-27.650, 153.291], [-27.612, 153.395]]); // All five ferry stops
 
-        L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-            attribution: '© OpenStreetMap contributors © CARTO | Data: TransLink'
-        }).addTo(map);
+        // The base map stops at bayBounds, so never zoom out past its edges
+        function limitZoomOut() {
+            map.setMinZoom(map.getBoundsZoom(bayBounds, true));
+        }
+        limitZoomOut();
+        map.on('resize', limitZoomOut);
+
+        // --- BASE MAP (made in QGIS from Queensland Government data) ---
+        map.attributionControl.addAttribution('© State of Queensland | Data: TransLink');
+        map.createPane('land').style.zIndex = 200; // Keeps land under the routes and ferries
+
+        async function drawBaseMap() {
+            try {
+                const response = await fetch('/smbi-basemap.geojson');
+                L.geoJSON(await response.json(), {
+                    pane: 'land',
+                    interactive: false,
+                    style: { fillColor: '#f3efe4', fillOpacity: 1, color: '#a9b5a6', weight: 1 }
+                }).addTo(map);
+            } catch (error) {
+                console.error("Could not load base map:", error);
+            }
+        }
+        drawBaseMap();
+
+        // Places the ferry stops at are always labelled; the rest appear when zoomed in
+        const places = [
+            { name: 'Redland Bay', at: [-27.6225, 153.302], ferryStop: true },
+            { name: 'Russell', at: [-27.649, 153.386], ferryStop: true },
+            { name: 'Macleay', at: [-27.620, 153.3620], ferryStop: true },
+            { name: 'Lamb', at: [-27.626, 153.3782], ferryStop: true },
+            { name: 'Karragarra', at: [-27.6386, 153.3733], ferryStop: true },
+            { name: 'North Stradbroke Island', at: [-27.61, 153.431] },
+            { name: 'Coochiemudlo Island', at: [-27.5694, 153.3324] },
+            { name: 'Garden Island', at: [-27.6148, 153.3374] },
+            { name: 'Perulpa Island', at: [-27.6124, 153.3705] },
+            { name: 'Pannikin Island', at: [-27.6515, 153.3325] },
+            { name: 'Long Island', at: [-27.6813, 153.355] },
+            { name: 'Lagoon Island', at: [-27.6861, 153.3275] },
+            { name: 'Willes Island', at: [-27.654, 153.405] },
+            { name: 'Oak Island', at: [-27.7218, 153.3891] },
+            { name: 'Tabby Tabby Island', at: [-27.7402, 153.3725] },
+            { name: 'Stingaree Island', at: [-27.7364, 153.4197] }
+        ];
+
+        places.forEach(place => {
+            L.tooltip({
+                permanent: true,
+                direction: 'center',
+                interactive: false,
+                className: place.ferryStop ? 'place-label ferry-stop' : 'place-label'
+            }).setLatLng(place.at).setContent(place.name).addTo(map);
+        });
+
+        function toggleMinorLabels() {
+            map.getContainer().classList.toggle('hide-minor-labels', map.getZoom() < 13);
+        }
+        toggleMinorLabels();
+        map.on('zoomend', toggleMinorLabels);
 
         // --- COLOR PALETTE LOGIC ---
         const icons = {
