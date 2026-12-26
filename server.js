@@ -86,6 +86,7 @@ app.get('/api/ferries', async (req, res) => {
                 vesselName: vesselName,
                 staticRouteId: tripInfo.route_id,
                 destination: tripInfo.destination,
+                is_terminating: tripInfo.is_terminating,
                 latitude: currentLat,
                 longitude: currentLon,
                 history: activeHistory // Send the cleaned tail to the phone!
