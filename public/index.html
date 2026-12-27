@@ -17,6 +17,14 @@
         .place-label::before { display: none; }
         .place-label.ferry-stop { color: #1f2d3a; font-size: 13px; font-weight: bold; }
         .hide-minor-labels .place-label:not(.ferry-stop) { display: none; }
+        #map-container { position: relative; }
+        #live-data-note {
+            position: absolute; top: 10px; left: 54px; right: 10px; z-index: 1000; /* Clear of the zoom buttons */
+            width: fit-content; margin: 0 auto; padding: 8px 12px; box-sizing: border-box;
+            background: #fff4d6; color: #4a3800; border: 1px solid #d9a400; border-radius: 5px;
+            font-size: 14px; line-height: 1.35; pointer-events: none;
+        }
+        #live-data-note:empty { display: none; }
         #schedule-container { height: 40vh; padding: 15px; overflow-y: auto; box-sizing: border-box; }
         h2 { margin-top: 0; color: #333; }
         table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border-radius: 5px; overflow: hidden; }
@@ -55,7 +63,10 @@
 </head>
 <body>
 
-    <div id="map"></div>
+    <div id="map-container">
+        <div id="map"></div>
+        <div id="live-data-note" role="status"></div>
+    </div>
 
     <div id="schedule-container">
     <h2>Upcoming Departures</h2>
@@ -218,10 +229,21 @@
         // --- LIVE FERRY LOGIC ---
         let liveMapLayers = [];
 
+        // An empty list can also mean no ferries are running, so the wording has to suit both
+        const NO_DATA_NOTE = "No live ferry data from TransLink GTFS. Any ferries running now won't show on the map.";
+        const NOT_UPDATING_NOTE = "Live ferry positions aren't updating. Trying again shortly.";
+
+        function setLiveDataNote(text) {
+            const note = document.getElementById('live-data-note');
+            if (note.textContent !== text) note.textContent = text; // Screen readers announce every change
+        }
+
         async function updateFerryLocations() {
             try {
                 const response = await fetch('/api/ferries');
-                const ferries = await response.json();
+                // Our server answers 500 when it can't get TransLink's feed
+                if (!response.ok && response.status !== 500) throw new Error(`Server error: ${response.status}`);
+                const ferries = response.ok ? await response.json() : [];
 
                 // Clear the map
                 liveMapLayers.forEach(layer => map.removeLayer(layer));
@@ -250,8 +272,11 @@
                     marker.bindPopup(`<b>${ferry.vesselName}</b><br>Route: ${ferry.staticRouteId ? ferry.staticRouteId.replace('-4619', '') : 'Unknown'}<br>Heading to: ${ferry.destination}${statusText}`);
                     liveMapLayers.push(marker);
                 });
+
+                setLiveDataNote(ferries.length === 0 ? NO_DATA_NOTE : '');
             } catch (error) {
                 console.error("Map fetch error:", error);
+                setLiveDataNote(NOT_UPDATING_NOTE);
             }
         }
 
