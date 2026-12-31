@@ -3,858 +3,4492 @@
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636836-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636837-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636838-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636839-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636840-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636841-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636842-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636843-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636844-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636845-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636846-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636847-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636848-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0382",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636849-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636850-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636851-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636852-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636853-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636854-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636855-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636856-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636857-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636858-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636859-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636860-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636861-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636862-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636863-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636864-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636865-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636866-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636867-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636868-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636869-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636870-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0382",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636871-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0382",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636872-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0382",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636873-SMBI 26_27-43030": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636874-SMBI 26_27-43030": {
     "destination": "Redland Bay Marina",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0384",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636875-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636876-SMBI 26_27-43030": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636974-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636975-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636976-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636977-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636978-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636979-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636980-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636981-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636982-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636983-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636984-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636985-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636986-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0382",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636987-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636988-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636989-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636990-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636991-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636992-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636993-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636994-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636995-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636996-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636997-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636998-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636999-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37637000-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37637001-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37637002-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37637003-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37637004-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0381",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37637005-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37637006-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37637007-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37637008-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0382",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37637009-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0382",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37637010-SMBI 26_27-43032": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37637011-SMBI 26_27-43032": {
     "destination": "Redland Bay Marina",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0384",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37637012-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37637013-SMBI 26_27-43032": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636889-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0381",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636890-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636891-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636892-SMBI 26_27-43031": {
     "destination": "Redland Bay Marina",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0385",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636893-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636894-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636895-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0380",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636896-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636897-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636898-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636899-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0376",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636900-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0305",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636901-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636902-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636903-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636904-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636905-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636906-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636907-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636908-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636909-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0386",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636910-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636911-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636912-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636913-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636914-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636915-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636916-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636917-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636918-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636919-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636920-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636921-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636922-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636923-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636924-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636925-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636926-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636927-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636928-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636929-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636930-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0379",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636931-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0389",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636932-SMBI 26_27-43031": {
     "destination": "Redland Bay Marina",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0385",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636933-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636934-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636935-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636936-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636937-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636938-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636939-SMBI 26_27-43031": {
     "destination": "Russell Island",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0387",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636940-SMBI 26_27-43031": {
     "destination": "Russell Island",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0387",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636941-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0382",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636942-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0382",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636943-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0382",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636944-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0383",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636945-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0295",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Russell"
+      },
+      {
+        "seq": 2,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 5,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636946-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0382",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636947-SMBI 26_27-43031": {
     "destination": "Russell then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0294",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Russell"
+      },
+      {
+        "seq": 3,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 4,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 5,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 6,
+        "stop": "Redland Bay"
+      }
+    ]
   },
   "37636948-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0377",
-    "is_terminating": true
+    "is_terminating": true,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      }
+    ]
   },
   "37636949-SMBI 26_27-43031": {
     "destination": "Karragarra then Islands",
     "route_id": "SMBI-30",
     "shape_id": "SMBI0382",
-    "is_terminating": false
+    "is_terminating": false,
+    "stops": [
+      {
+        "seq": 1,
+        "stop": "Redland Bay"
+      },
+      {
+        "seq": 2,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 3,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 4,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 5,
+        "stop": "Russell"
+      },
+      {
+        "seq": 6,
+        "stop": "Lamb"
+      },
+      {
+        "seq": 7,
+        "stop": "Macleay"
+      },
+      {
+        "seq": 8,
+        "stop": "Karragarra"
+      },
+      {
+        "seq": 9,
+        "stop": "Redland Bay"
+      }
+    ]
   }
 }

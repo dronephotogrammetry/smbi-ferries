@@ -84,6 +84,8 @@ async function buildSchedule() {
 
     console.log("5. Finding True Final Destinations & Crunching Stop Times...");
     const tripFinalStops = {};
+    const tripStops = {}; // Every stop on each trip, for showing where a boat goes next
+    const shortName = stop => stop.replace(/ (Island|Marina).*/, '');
     const schedule = [];
     await new Promise(resolve => {
         fs.createReadStream('./gtfs_data/stop_times.txt').pipe(csv())
@@ -95,10 +97,21 @@ async function buildSchedule() {
                         tripFinalStops[row.trip_id] = { seq: seq, stop_id: row.stop_id };
                     }
 
+                    // Keep the stops where people can get off (drop_off_type 1 means they can't)
+                    if (targetStops[row.stop_id] && row.drop_off_type !== '1') {
+                        if (!tripStops[row.trip_id]) tripStops[row.trip_id] = [];
+                        tripStops[row.trip_id].push({
+                            seq: seq,
+                            stop: shortName(targetStops[row.stop_id]),
+                            time: row.arrival_time.slice(0, 5)
+                        });
+                    }
+
                     // Save the schedule info, skipping stops where nobody can board (pickup_type 1)
                     if (targetStops[row.stop_id] && row.pickup_type !== '1') {
                         schedule.push({
                             trip_id: row.trip_id, 
+                            seq: seq,
                             time: row.departure_time, 
                             destination: tripData[row.trip_id].destination,
                             stop: targetStops[row.stop_id], 
@@ -112,6 +125,7 @@ async function buildSchedule() {
     });
 
     console.log("6. Finalizing Dictionary and Schedule Files...");
+    for (const stops of Object.values(tripStops)) stops.sort((a, b) => a.seq - b.seq);
     const tripDict = {};
     
     // Now that we know the true final stop, build the Red Flags!
@@ -129,7 +143,8 @@ async function buildSchedule() {
             destination: tripData[tripId].destination,
             route_id: tripData[tripId].route_id,
             shape_id: tripData[tripId].shape_id,
-            is_terminating: isTerminating
+            is_terminating: isTerminating,
+            stops: (tripStops[tripId] || []).map(({ seq, stop }) => ({ seq, stop }))
         };
         
         // Save the flag so the timetable loop below can grab it
@@ -143,12 +158,16 @@ async function buildSchedule() {
         stop: entry.stop,
         days: entry.days,
         dates: entry.dates,
-        is_terminating: tripData[entry.trip_id].is_terminating
+        is_terminating: tripData[entry.trip_id].is_terminating,
+        // The stops after this one, in sailing order
+        onward: (tripStops[entry.trip_id] || [])
+            .filter(({ seq }) => seq > entry.seq)
+            .map(({ stop, time }) => ({ stop, time }))
     }));
 
     // Save the files!
     fs.writeFileSync('./trip-dict.json', JSON.stringify(tripDict, null, 2));
-    fs.writeFileSync('./public/smbi-timetable.json', JSON.stringify(cleanSchedule, null, 2));
+    fs.writeFileSync('./public/smbi-timetable.json', '[\n' + cleanSchedule.map(row => JSON.stringify(row)).join(',\n') + '\n]\n');
 
     console.log("7. Extracting FULL Resolution Route Shapes...");
     const rawShapes = {};
