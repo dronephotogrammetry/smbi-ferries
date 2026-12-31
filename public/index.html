@@ -31,6 +31,12 @@
         th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #ddd; }
         th { background-color: #0078d7; color: white; }
         tr:hover { background-color: #f1f1f1; }
+        th, td { padding: 12px 10px; }
+        td { vertical-align: top; line-height: 1.6; }
+        td:first-child:not([colspan]) { white-space: nowrap; width: 1%; }
+        .stops { font-size: 15px; }
+        .stop { white-space: nowrap; } /* Keeps each stop with its time when the line wraps */
+        .arrow { color: #0078d7; }
 
         /* --- NEW TERMINAL TAB CSS GOES HERE --- */
         .terminal-tabs {
@@ -83,7 +89,7 @@
         <thead>
             <tr>
                 <th>Time</th>
-                <th>Destination</th>
+                <th>Stops, in order</th>
             </tr>
         </thead>
         <tbody id="schedule-body">
@@ -269,7 +275,11 @@
                     // 3. Add clear text to the popup so people know for sure!
                     let statusText = ferry.is_terminating ? "<br><b style='color:red;'>⚠️ Terminates at Russell Island</b>" : "";
                     
-                    marker.bindPopup(`<b>${ferry.vesselName}</b><br>Route: ${ferry.staticRouteId ? ferry.staticRouteId.replace('-4619', '') : 'Unknown'}<br>Heading to: ${ferry.destination}${statusText}`);
+                    const headingText = ferry.next_stops?.length
+                        ? `Next stops: ${ferry.next_stops.join(' → ')}`
+                        : `Heading to: ${ferry.destination}`;
+
+                    marker.bindPopup(`<b>${ferry.vesselName}</b><br>Route: ${ferry.staticRouteId ? ferry.staticRouteId.replace('-4619', '') : 'Unknown'}<br>${headingText}${statusText}`, { maxWidth: 230, autoPanPaddingTopLeft: [54, 10] });
                     liveMapLayers.push(marker);
                 });
 
@@ -334,7 +344,7 @@ async function loadSchedule() {
         const seen = new Set();
         
         for (const trip of todaysFerries) {
-            const signature = `${trip.time}-${trip.destination}-${trip.stop}`;
+            const signature = `${trip.time}-${trip.destination}-${trip.stop}-${JSON.stringify(trip.onward)}`;
             if (!seen.has(signature)) {
                 seen.add(signature);
                 uniqueFerries.push(trip);
@@ -359,6 +369,22 @@ async function loadSchedule() {
     }
 }
 
+// Lists where a boat goes next, such as "Karragarra 10:45 → Macleay 10:48".
+// Some boats pass the islands twice, so each place appears once, at its first arrival.
+function describeStops(trip, terminalName) {
+    const seen = new Set([terminalName.replace(/ (Island|Marina).*/, '')]);
+    const stops = (trip.onward || []).filter(({ stop }) => !seen.has(stop) && seen.add(stop));
+
+    // Timetable files built before onward stops were added only have the headsign
+    if (stops.length === 0) return trip.destination;
+
+    return stops.map(({ stop, time }, i) => {
+        const [hour, min] = time.split(':');
+        const arrow = i < stops.length - 1 ? ' <span class="arrow">→</span>' : '';
+        return `<span class="stop"><strong>${stop}</strong> ${hour % 12 || 12}:${min}${arrow}</span>`;
+    }).join(' ');
+}
+
 // NEW: Function to render the table based on the selected tab
 function renderTable(terminalName) {
     const finalDepartures = scheduleByTerminal[terminalName] || [];
@@ -376,19 +402,18 @@ function renderTable(terminalName) {
         dateObj.setHours(parseInt(hour) % 24, parseInt(min)); 
         const friendlyTime = dateObj.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 
-        // CLEAN THE TEXT: Strip anything after " then " or " via "
-        let cleanDest = trip.destination.replace(/( then | via ).*/i, '').trim();
+        const stopList = describeStops(trip, terminalName);
 
         const isTerminating = trip.is_terminating === true;
         
         const displayDest = isTerminating 
-            ? `${cleanDest} <br><span style="color: #cb2b3e; font-size: 0.85em; font-weight: bold;">⚠️ Terminates at Russell</span>` 
-            : cleanDest;
+            ? `${stopList} <br><span style="color: #cb2b3e; font-size: 0.85em; font-weight: bold;">⚠️ Terminates at Russell</span>` 
+            : stopList;
             
         const row = `
             <tr>
                 <td><strong>${friendlyTime}</strong></td>
-                <td>${displayDest}</td>
+                <td class="stops">${displayDest}</td>
             </tr>
         `;
         tableBody.innerHTML += row;

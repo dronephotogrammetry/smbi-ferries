@@ -23,6 +23,15 @@ let lastFetchTime = 0;
 const CACHE_LIFESPAN = 10000;
 const serverFerryHistory = {}; // NEW: The server's memory bank for the tails!
 
+// The stops a ferry has still to reach, using the stop number in TransLink's live feed
+function nextStops(vehicle, stops) {
+    const current = vehicle.currentStopSequence;
+    if (!current || !stops) return [];
+    const { STOPPED_AT } = GtfsRealtimeBindings.transit_realtime.VehiclePosition.VehicleStopStatus;
+    const atStop = vehicle.currentStatus === STOPPED_AT;
+    return stops.filter(({ seq }) => atStop ? seq > current : seq >= current).map(({ stop }) => stop);
+}
+
 app.get('/api/ferries', async (req, res) => {
     try {
         const now = Date.now();
@@ -87,6 +96,7 @@ app.get('/api/ferries', async (req, res) => {
                 staticRouteId: tripInfo.route_id,
                 destination: tripInfo.destination,
                 is_terminating: tripInfo.is_terminating,
+                next_stops: nextStops(ferry.vehicle, tripInfo.stops),
                 latitude: currentLat,
                 longitude: currentLon,
                 history: activeHistory // Send the cleaned tail to the phone!
